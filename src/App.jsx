@@ -21,7 +21,7 @@ const App = () => {
     },[])
   return (
     <div className='w-full '>
-     <div className='flex flex-col jsutify-center items-center shadow-lg mt-8 w-1/2  mx-auto bg-white rounded-lg '>
+     <div className='flex flex-col jsutify-center items-center shadow-lg mt-8 w-1/2  mx-auto bg-yellow-300 rounded-lg '>
       <SearchBox fetchData={fetchData}/>
       <Content data={data}/>
     </div>
